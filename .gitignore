@@ -1,0 +1,10 @@
+# Ignore checkpoints and sample outputs
+checkpoints/
+samples/
+pix2pix/samples_test/
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+.env
